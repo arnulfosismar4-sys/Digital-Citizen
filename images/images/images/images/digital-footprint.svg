@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t">
+  <title id="t">Illustration of footprints leading across a screen</title>
+  <rect width="400" height="300" rx="12" fill="#e6f4fc"/>
+  <rect x="40" y="40" width="320" height="220" rx="10" fill="#fff" stroke="#000" stroke-width="5"/>
+  <rect x="40" y="40" width="320" height="30" rx="10" fill="#000"/>
+  <g fill="#5aaee0">
+    <ellipse cx="100" cy="215" rx="14" ry="22"/><circle cx="90" cy="184" r="5"/><circle cx="100" cy="180" r="5"/><circle cx="110" cy="184" r="5"/>
+    <ellipse cx="170" cy="170" rx="14" ry="22"/><circle cx="160" cy="139" r="5"/><circle cx="170" cy="135" r="5"/><circle cx="180" cy="139" r="5"/>
+    <ellipse cx="240" cy="215" rx="14" ry="22"/><circle cx="230" cy="184" r="5"/><circle cx="240" cy="180" r="5"/><circle cx="250" cy="184" r="5"/>
+    <ellipse cx="310" cy="170" rx="14" ry="22"/><circle cx="300" cy="139" r="5"/><circle cx="310" cy="135" r="5"/><circle cx="320" cy="139" r="5"/>
+  </g>
+</svg>
