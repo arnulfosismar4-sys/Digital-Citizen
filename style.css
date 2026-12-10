@@ -1,0 +1,344 @@
+/* =========================================================
+   Be a Responsible Digital Citizen - IS 111 Final Project
+   One external stylesheet shared by index.html, content.html
+   and resources.html.
+   Colors: black, white, and light blue.
+   ========================================================= */
+
+/* ---------- 1. Color and size variables ---------- */
+:root {
+  --black: #000000;
+  --white: #ffffff;
+  --light-blue: #bfe3f7;      /* main light-blue accent */
+  --pale-blue: #e6f4fc;       /* soft background sections */
+  --mid-blue: #5aaee0;        /* used for borders and details */
+  --gray-text: #333333;       /* body text, dark enough for contrast */
+  --radius: 10px;
+  --max-width: 1000px;
+}
+
+/* ---------- 2. Basic reset ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--gray-text);
+  background-color: var(--white);
+}
+
+img {
+  max-width: 100%;   /* images shrink on small screens */
+  height: auto;
+  display: block;
+}
+
+a {
+  color: #004a75;    /* dark blue link, good contrast on white */
+}
+
+a:hover {
+  color: var(--black);
+}
+
+/* Visible outline for keyboard users */
+a:focus,
+button:focus {
+  outline: 3px solid var(--mid-blue);
+  outline-offset: 2px;
+}
+
+/* ---------- 3. Headings ---------- */
+h1, h2, h3 {
+  color: var(--black);
+  line-height: 1.3;
+}
+
+h1 { font-size: 2.2rem; margin: 0 0 0.5rem; }
+h2 { font-size: 1.6rem; margin-top: 0; }
+h3 { font-size: 1.2rem; margin-bottom: 0.4rem; }
+
+/* ---------- 4. Skip link (accessibility) ---------- */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  background: var(--light-blue);
+  color: var(--black);
+  padding: 0.5rem 1rem;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* ---------- 5. Header and navigation ---------- */
+.site-header {
+  background-color: var(--black);
+  color: var(--white);
+  border-bottom: 5px solid var(--light-blue);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;           /* menu moves below the title on small screens */
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.3rem;
+  color: var(--white);
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.site-nav a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: var(--white);
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.site-nav a:hover {
+  background-color: var(--light-blue);
+  color: var(--black);
+}
+
+/* Highlights the page the visitor is currently on */
+.site-nav a.active {
+  background-color: var(--light-blue);
+  color: var(--black);
+  font-weight: bold;
+}
+
+/* ---------- 6. Page layout ---------- */
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 2.5rem;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+/* ---------- 7. Hero (top of Home page) ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  background-color: var(--pale-blue);
+  border-radius: var(--radius);
+  padding: 2rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+}
+
+/* Page title banner used on content.html and resources.html */
+.page-banner {
+  background-color: var(--pale-blue);
+  border-left: 6px solid var(--black);
+  border-radius: var(--radius);
+  padding: 1.5rem 2rem;
+}
+
+.page-banner p {
+  margin-bottom: 0;
+}
+
+/* ---------- 8. Buttons ---------- */
+.button {
+  display: inline-block;
+  background-color: var(--black);
+  color: var(--white);
+  padding: 0.7rem 1.4rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: var(--light-blue);
+  color: var(--black);
+}
+
+/* ---------- 9. Cards ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background-color: var(--white);
+  border: 2px solid var(--light-blue);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card.dark {
+  background-color: var(--black);
+  border-color: var(--black);
+}
+
+.card.dark,
+.card.dark h3 {
+  color: var(--white);
+}
+
+/* ---------- 10. Topic sections (content.html) ---------- */
+.topic {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 1.75rem;
+  align-items: start;
+  border: 2px solid var(--light-blue);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.topic img {
+  border-radius: var(--radius);
+}
+
+.example {
+  background-color: var(--pale-blue);
+  border-left: 5px solid var(--mid-blue);
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+}
+
+.tip {
+  background-color: var(--black);
+  color: var(--white);
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+}
+
+/* Table of contents on the content page */
+.toc ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.toc a {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  background-color: var(--light-blue);
+  color: var(--black);
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.toc a:hover {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+/* ---------- 11. Do's and Don'ts table ---------- */
+.table-wrap {
+  overflow-x: auto;   /* table scrolls sideways on small phones */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding-bottom: 0.5rem;
+}
+
+th, td {
+  border: 1px solid var(--mid-blue);
+  padding: 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--pale-blue);
+}
+
+/* ---------- 12. Lists ---------- */
+.check-list li,
+.plain-list li {
+  margin-bottom: 0.4rem;
+}
+
+.references li {
+  margin-bottom: 0.8rem;
+}
+
+/* ---------- 13. Footer ---------- */
+.site-footer {
+  background-color: var(--black);
+  color: var(--white);
+  border-top: 5px solid var(--light-blue);
+  text-align: center;
+  padding: 1.5rem 1.25rem;
+}
+
+.site-footer p {
+  margin: 0.25rem 0;
+}
+
+.site-footer a {
+  color: var(--light-blue);
+}
+
+/* ---------- 14. Responsive design (tablet and phone) ---------- */
+@media (max-width: 760px) {
+  h1 { font-size: 1.8rem; }
+
+  .hero,
+  .topic {
+    grid-template-columns: 1fr;   /* stack image and text */
+  }
+
+  .hero {
+    padding: 1.25rem;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
