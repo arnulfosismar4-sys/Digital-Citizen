@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="t">
+  <title id="t">Illustration of connected people sharing information online</title>
+  <rect width="600" height="400" rx="16" fill="#e6f4fc"/>
+  <g stroke="#5aaee0" stroke-width="4" fill="none">
+    <line x1="300" y1="200" x2="120" y2="90"/>
+    <line x1="300" y1="200" x2="480" y2="90"/>
+    <line x1="300" y1="200" x2="120" y2="310"/>
+    <line x1="300" y1="200" x2="480" y2="310"/>
+  </g>
+  <circle cx="300" cy="200" r="62" fill="#000"/>
+  <circle cx="300" cy="182" r="18" fill="#bfe3f7"/>
+  <path d="M265 232 q35 -42 70 0 z" fill="#bfe3f7"/>
+  <g fill="#fff" stroke="#000" stroke-width="4">
+    <circle cx="120" cy="90" r="40"/><circle cx="480" cy="90" r="40"/>
+    <circle cx="120" cy="310" r="40"/><circle cx="480" cy="310" r="40"/>
+  </g>
+  <g fill="#5aaee0">
+    <circle cx="120" cy="82" r="11"/><path d="M100 110 q20 -26 40 0 z"/>
+    <circle cx="480" cy="82" r="11"/><path d="M460 110 q20 -26 40 0 z"/>
+    <circle cx="120" cy="302" r="11"/><path d="M100 330 q20 -26 40 0 z"/>
+    <circle cx="480" cy="302" r="11"/><path d="M460 330 q20 -26 40 0 z"/>
+  </g>
+</svg>
