@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t">
+  <title id="t">Illustration of a phone showing a post with a pause symbol</title>
+  <rect width="400" height="300" rx="12" fill="#e6f4fc"/>
+  <rect x="130" y="25" width="140" height="250" rx="20" fill="#000"/>
+  <rect x="142" y="50" width="116" height="200" rx="8" fill="#fff"/>
+  <rect x="152" y="62" width="96" height="10" rx="5" fill="#bfe3f7"/>
+  <rect x="152" y="80" width="70" height="10" rx="5" fill="#bfe3f7"/>
+  <circle cx="200" cy="165" r="38" fill="#5aaee0"/>
+  <rect x="187" y="148" width="9" height="34" fill="#fff"/>
+  <rect x="205" y="148" width="9" height="34" fill="#fff"/>
+  <rect x="152" y="218" width="96" height="20" rx="10" fill="#000"/>
+</svg>
