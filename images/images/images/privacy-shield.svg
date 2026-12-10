@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t">
+  <title id="t">Illustration of a shield with a padlock protecting personal data</title>
+  <rect width="400" height="300" rx="12" fill="#e6f4fc"/>
+  <path d="M200 30 L300 65 V150 C300 210 255 248 200 272 C145 248 100 210 100 150 V65 Z" fill="#000"/>
+  <path d="M200 48 L284 77 V150 C284 198 248 230 200 251 C152 230 116 198 116 150 V77 Z" fill="#bfe3f7"/>
+  <rect x="170" y="140" width="60" height="50" rx="6" fill="#000"/>
+  <path d="M180 140 v-14 a20 20 0 0 1 40 0 v14" fill="none" stroke="#000" stroke-width="9"/>
+  <circle cx="200" cy="162" r="7" fill="#5aaee0"/>
+</svg>
